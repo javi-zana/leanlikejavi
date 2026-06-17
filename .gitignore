@@ -1,0 +1,11 @@
+# OS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Keep food photos local by default until the app handles storage.
+# Remove this block if you want photos versioned in git.
+photos/food/*
+!photos/food/README.md
