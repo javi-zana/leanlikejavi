@@ -20,7 +20,7 @@
 
 ## Targets (working numbers — refine as data comes in)
 - **Daily calories:** _(maintenance estimate — fill in once stats are known)_
-- **Protein:** _(g/day — recomp default ~1.6–2.2 g/kg bodyweight)_
+- **Protein:** _(g/day — ZANA default ≥0.8 g/lb bodyweight)_
 - **Carbs / Fat:** _(split the remaining calories per preference)_
 - **Training:** _(days/week, split)_
 
